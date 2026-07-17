@@ -6,7 +6,7 @@ export default function HotelCard({ hotel }) {
     : null;
 
   return (
-    <Link to={`/hotels/${hotel.id}`} className="hotel-card">
+    <Link to={`/resort/${hotel.id}`} className="hotel-card">
       {hotel.image_url ? (
         <img src={hotel.image_url} alt={hotel.name} className="hotel-card-img" />
       ) : (

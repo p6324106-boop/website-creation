@@ -23,6 +23,7 @@ class BookingCreate(BaseModel):
 class BookingResponse(BaseModel):
     id: int
     room_id: int
+    user_id: int | None = None
     guest_name: str
     guest_email: str
     check_in: date
